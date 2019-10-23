@@ -1,6 +1,3 @@
-# Research Training(15.0c)
-<hr>
-
 Course: Research Training(15.0c) <br>
 Author: Shrija Srinivasan <br>
 Email-ID: shrija.srinivasan@ki.se <br>
